@@ -1,7 +1,29 @@
-__pycache__/
-*.py[cod]
-venv/
-.env
-
+# Local dependencies
 node_modules/
-*/node_modules/
+**/node_modules/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Build output
+dist/
+build/
+coverage/
+/scratch/
+/output/
+
+# Generated media and temporary files
+backend/uploads/
+backend/generated/
+backend/data/
+*.log
+*.tmp
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/

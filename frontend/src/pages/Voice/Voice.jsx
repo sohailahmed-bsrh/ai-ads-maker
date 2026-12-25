@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useProjectStore } from '../../state/projectStore.jsx';
+import ProfileLink from '../../components/ProfileLink.jsx';
 import * as api from '../../services/api.js';
 import './Voice.css';
 
@@ -199,6 +200,7 @@ const Voice = () => {
               );
             })}
           </nav>
+          <ProfileLink />
         </header>
 
         {/* ══ MAIN CONTENT ══ */}

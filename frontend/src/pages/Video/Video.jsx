@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useProjectStore } from '../../state/projectStore.jsx';
+import ProfileLink from '../../components/ProfileLink.jsx';
 import * as api from '../../services/api.js';
 import './Video.css';
 
@@ -178,6 +179,7 @@ const Video = () => {
               );
             })}
           </nav>
+          <ProfileLink />
         </header>
 
         {/* ══ MAIN ══ */}

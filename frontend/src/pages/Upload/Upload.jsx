@@ -1,6 +1,7 @@
 import React, { useState, useRef, useCallback } from 'react';
 import { useProjectStore } from '../../state/projectStore.jsx';
 import { uploadProductData } from '../../services/api.js';
+import ProfileLink from '../../components/ProfileLink.jsx';
 import './Upload.css';
 
 /* ── Step definitions ───────────────────────────────────────────── */
@@ -173,6 +174,7 @@ const Upload = () => {
               );
             })}
           </nav>
+          <ProfileLink />
         </header>
 
         {/* ══ MAIN CONTENT ══ */}
